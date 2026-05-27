@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Janani's Portfolio</title>
+	<link rel = "stylesheet" href = "StyleMain.css">
+	<script src="scripts.js" defer></script>
+	
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="web-name">Janani's Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="Main_1.html">Home</a></li>
+            <li><a href="PersonalInfo_1.html">Profile</a></li>
+            <li><a href="Tools_1.html">Tools</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-section">
+        <h1 class="main-title">Unit Converter</h1>
+		<div class="calc-card" style="margin: 20px auto;">
+    <div class="calc-header">
+        Unit Converter
+    </div>
+
+    <div class="calc-body">
+        <div class="inputs-row">
+            <input type="number" id="converterInput" class="calc-input" style="width: 100%;" placeholder="Enter number value to convert" step="any">
+        </div>
+
+        <div class="operators-row" style="flex-wrap: wrap; gap: 10px;">
+            <button onclick="convertUnit('cmToM')" class="btn-op" style="width: auto; padding: 0 15px; font-size: 16px;" title="Convert Centimeters to Meters">
+                cm &rarr; m
+            </button>
+            <button onclick="convertUnit('mToCm')" class="btn-op" style="width: auto; padding: 0 15px; font-size: 16px;" title="Convert Meters to Centimeters">
+                m &rarr; cm
+            </button>
+            <button onclick="convertUnit('mToKm')" class="btn-op" style="width: auto; padding: 0 15px; font-size: 16px;" title="Convert Meters to Kilometers">
+                m &rarr; km
+            </button>
+            <button onclick="convertUnit('kmToM')" class="btn-op" style="width: auto; padding: 0 15px; font-size: 16px;" title="Convert Kilometers to Meters">
+                km &rarr; m
+            </button>
+        </div>
+
+        <div class="result-box" id="converterResult">
+            0
+        </div>
+    </div>
+</div>
+</main>
+	
+</body>
+</html>

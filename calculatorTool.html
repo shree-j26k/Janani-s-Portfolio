@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Janani's Portfolio</title>
+	<link rel = "stylesheet" href = "StyleMain.css">
+	<script src="scripts.js" defer></script>
+	
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="web-name">Janani's Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="Main_1.html">Home</a></li>
+            <li><a href="PersonalInfo_1.html">Profile</a></li>
+            <li><a href="Tools_1.html">Tools</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-section">
+        <h1 class="main-title">Calculator</h1>
+		<div class="calc-card">
+        
+        <div class="calc-header">
+            Simple Calculator
+        </div>
+        
+        <div class="calc-body">
+            
+            <div class="inputs-row">
+                <input type="number" id="calcNum1" class="calc-input" placeholder="Num 1">
+                <input type="number" id="calcNum2" class="calc-input" placeholder="Num 2">
+            </div>
+            
+            <div class="operators-row">
+                <button onclick="calculate('add')" class="btn-op">+</button>
+                <button onclick="calculate('sub')" class="btn-op">-</button>
+                <button onclick="calculate('mul')" class="btn-op">*</button>
+                <button onclick="calculate('div')" class="btn-op">/</button>
+            </div>
+            
+            <div class="result-box">
+                Result: <span id="calcResult">0</span>
+            </div>
+            
+        </div>
+    </div>
+</main>
+	
+</body>
+</html>

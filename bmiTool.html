@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Janani's Portfolio</title>
+	<link rel = "stylesheet" href = "StyleMain.css">
+	<script src="scripts.js" defer></script>
+	
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="web-name">Janani's Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="Main_1.html">Home</a></li>
+            <li><a href="PersonalInfo_1.html">Profile</a></li>
+            <li><a href="Tools_1.html">Tools</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-section">
+	<h1 class="main-title">BMI Calculator</h1>
+        <div class="calc-card" style="margin: 20px auto;">
+		 
+    <div class="calc-header">
+        BMI Calculator
+    </div>
+
+    <div class="calc-body">
+        <div class="inputs-row">
+            <input type="number" id="bmiWeight" class="calc-input" placeholder="Weight (kg)" min="1" step="any">
+            <input type="number" id="bmiHeight" class="calc-input" placeholder="Height (cm)" min="1" step="any">
+        </div>
+
+        <div class="operators-row">
+            <button onclick="checkBMI()" class="btn-op" style="width: auto; padding: 0 25px;" title="Calculate Body Mass Index">
+                Calculate BMI
+            </button>
+        </div>
+
+        <div class="result-box" id="bmiResult">
+            Enter stats above
+        </div>
+    </div>
+</div
+</main>
+	
+</body>
+</html>

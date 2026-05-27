@@ -1,0 +1,394 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+.navbar {
+    background-color: #ff5ec1; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+}
+
+.web-name {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #b30047;
+    font-size: 18px;
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+.main-section {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    text-align: center;     
+    padding: 40px 20px;     
+}
+
+.main-title {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 25px;    
+}
+
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;       
+    justify-content: center;
+    gap: 15px;              
+    width: 100%;
+}
+
+div.gallery-item {
+    border: 1px solid #ccc;
+    width: 300px;           
+    transition: border 0.2s ease;
+}
+
+div.gallery-item:hover {
+    border: 2px solid #660029;
+}
+
+div.gallery-item img {
+    width: 100%;
+    height: auto;
+}
+
+
+.profile-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 850px;
+    display: flex;          
+    border-radius: 8px;
+    overflow: hidden;       
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    
+    margin: 40px auto; 
+}
+
+
+.profile-sidebar {
+    background-color: #ffb3d1; 
+    color: #;
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;      
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+
+.profile-img{
+	width: 220px;
+    height: auto;
+    border: 1px solid #000000; 
+    margin-bottom: 20px;
+	
+}
+.profile-name {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.profile-content {
+    width: 67%;               
+    padding: 40px;    
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1e252b;
+    margin-bottom: 25px;
+}
+
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr; 
+    row-gap: 18px;
+    margin-bottom: 30px;
+}
+
+.info-label {
+    font-weight: bold;
+    color: #64748b; 
+    text-align: start;
+}
+
+.info-value {
+    color: #1e252b;
+    line-height: 1.4;
+    text-align: start;
+}
+
+
+.divider {
+    border: 0;
+    height: 1px;
+    background-color: #e2e8f0;
+    margin-bottom: 25px;
+}
+
+.sub-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e252b;
+    margin-bottom: 12px;
+    text-align: start;
+}
+
+.about-text {
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-align: start;
+}
+
+.cv-button {
+    display: inline-block;
+    text-decoration: none;
+    color: #ff0066; 
+    border: 1px solid #ff0066;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.cv-button:hover {
+    background-color: #ff99c2;
+    color: #ff0066;
+}
+
+
+@media (max-width: 680px) {
+    .profile-card {
+        flex-direction: column; 
+        margin: 20px 15px;      
+    }
+    .profile-sidebar, .profile-content {
+        width: 100%;
+    }
+    .info-grid {
+        grid-template-columns: 1fr; 
+        row-gap: 8px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .nav-links {
+        gap: 20px;
+    }
+    .main-title {
+        font-size: 36px;
+    }
+    div.gallery-item {
+        margin: 1px;
+        border: 1px solid #ccc;
+        width: 150px;
+    }
+    
+    div.gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+	div.gallery-tool {
+		display: flex;
+		flex-direction: row;       
+		justify-content: center;  
+		align-items: center;       
+		gap: 100px;                 
+		padding: 40px 10px;        
+		flex-wrap: wrap;           
+		width: 100%;
+	}
+
+	div.gallery-tool-item {
+		border: 1px solid #ccc;
+		width: 200px;                     
+		display: flex;           
+		justify-content: center; 
+		background-color: #ffffff;     
+		transition: border 0.2s ease;
+	}
+
+	div.gallery-tool-item:hover {
+		border: 2px solid #660029;
+	}
+
+	div.gallery-tool-item img {
+		width: 200px;                    
+		height: auto;
+		object-fit: contain;
+	}
+	
+	.calc-card {
+            background-color: #ffb3cc;
+            width: 100%;
+            max-width: 800px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+        }
+
+        /* Dark Title Banner Header */
+        .calc-header {
+            background-color: #ff3377; /* Deep dark grey/navy tone */
+            color: #ffffff;
+            text-align: center;
+            padding: 15px 20px;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        /* Inner Content Body Wrapper */
+        .calc-body {
+            padding: 25px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+		
+		.tax-body {
+            padding: 25px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Inputs Side-by-Side Row */
+        .inputs-row {
+            display: flex;
+            gap: 15px;
+            width: 100%;
+        }
+
+        .calc-input {
+            width: 50%;
+            padding: 12px 16px;
+            font-size: 18px;
+            border: 1px solid #cbd5e1; /* Subtle grey border */
+            border-radius: 6px;
+            color: #334155;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .calc-input:focus {
+            border-color: #2563eb; /* Blue highlight outline color on click */
+        }
+
+        /* Operator Buttons Grid Row */
+        .operators-row {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 5px 0;
+        }
+		
+
+        .btn-op {
+            background-color: #df80ff; /* Vibrant royal blue color from image */
+            color: #ffffff;
+            border: none;
+            width: 50px;
+            height: 50px;;
+            font-size: 20px;
+            font-weight: 500;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.15s ease;
+        }
+		
+		.btn-op-tax {
+            background-color: #df80ff; /* Vibrant royal blue color from image */
+            color: #ffffff;
+            border: none;
+            width: 180px;
+            height: auto;
+            font-size: 20px;
+            font-weight: 500;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.15s ease;
+        }
+        .btn-op:hover {
+            background-color: #d24dff; /* Slightly darker shade on cursor hover */
+        }
+
+        /* Result Display Bar Box */
+        .result-box {
+            background-color: #e2e8f0; /* Soft light grey background */
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            padding: 14px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #1e252b;
+            margin-top: 5px;
+        }
+
+        /* Responsive Mobile Layout Formatting */
+        @media (max-width: 600px) {
+            .inputs-row {
+                flex-direction: column; /* Stacks the two inputs vertically on mobile screens */
+                gap: 12px;
+            }
+            .calc-input {
+                width: 100%;
+            }
+            .btn-op {
+                width: 50px;
+                height: 50px; /* Makes clicking touch surfaces larger on small screens */
+            }
+        }
